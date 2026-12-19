@@ -347,7 +347,6 @@ nav aside{width:280px}
 .orbit{position:absolute;z-index:10;pointer-events:none;left:calc(65% - 46vmax);top:calc(45% - 46vmax);width:92vmax;height:92vmax;border:1vmax solid #ff2b39;border-radius:50%;filter:blur(2vmax);opacity:0}
 .hud,.hint{position:absolute;z-index:12;bottom:5%;left:var(--pad);right:var(--pad);display:flex;align-items:center;gap:22px}
 .hint{bottom:calc(5% + 62px);justify-content:space-between;letter-spacing:1.8px;text-transform:uppercase;font-size:10px;font-weight:700}
-.hint .siteCredit{position:absolute;right:0;bottom:-20px;font-size:9px;letter-spacing:.8px;text-transform:none;opacity:.72}
 .hint svg{margin-left:8px;animation:hint 1.6s infinite}
 .stage .hud button{background:transparent;box-shadow:none;padding:0;border-radius:0;color:white}
 .stage .hud>button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff80;flex-shrink:0}
