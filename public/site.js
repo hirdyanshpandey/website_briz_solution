@@ -185,7 +185,12 @@ if($('.tour')){
    inside.replaceChildren(...content.childNodes)
    panel.removeAttribute('aria-busy')
    if(!opening)play(inside,[{opacity:.12,translate:(back?-22:22)+'px 0'},{opacity:1,translate:'0 0'}],340)
-   if(!inside.querySelector('form'))inside.append(doc.querySelector('.closing'));inside.append(doc.querySelector('footer'))
+   if(!inside.querySelector('form')){
+    const closing=doc.querySelector('.closing')
+    if(closing)inside.append(closing)
+   }
+   const footer=doc.querySelector('footer')
+   if(footer)inside.append(footer)
    inside.dataset.path=path;inside.scrollTop=0;document.dispatchEvent(new Event('briz-page'))
    initView()
   }catch{if(id===revision)location.assign(path)}
