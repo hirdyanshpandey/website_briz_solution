@@ -1,7 +1,4 @@
 # Briz Solution
-
-[ChatGPT live preview](https://briz-solution.hirdyansh-pandey.chatgpt.site/) · [Capabilities](https://briz-solution.hirdyansh-pandey.chatgpt.site/capabilities) · [Technology map](https://briz-solution.hirdyansh-pandey.chatgpt.site/technology) · [About](https://briz-solution.hirdyansh-pandey.chatgpt.site/about)
-
 The showroom covers aviation and A320 training, VR and AR, enterprise software, automation, AI, cloud and managed services. Visitors can filter services, explore project results, ask questions by voice or text and prepare a WhatsApp enquiry.
 
 ## Run on your computer
