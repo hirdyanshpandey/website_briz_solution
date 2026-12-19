@@ -135,3 +135,55 @@ The server reads process environment variables. To use an optional local .env fi
 | cloudflare.mjs, wrangler.jsonc | Cloudflare Worker and static asset configuration |
 
 After pulling changes, run npm ci if the lockfile changed. Rebuild the public preview after editing source files. Generated folders sites, edge and .wrangler are intentionally ignored.
+
+
+## Quick Git & Production Reference
+
+### Push updates to GitHub
+
+```powershell
+git add .
+git status   # verify data/, .env*, and node_modules/ are NOT listed
+git commit -m "Describe your changes"
+git push -u origin main
+```
+
+If updating the remote URL for the first time:
+
+```powershell
+git remote set-url origin https://github.com/hirdyanshpandey/website_briz_solution.git
+git branch -M main
+git push -u origin main
+```
+
+### Run locally
+
+```powershell
+npm ci
+npm test     # optional backend check
+npm start
+```
+
+- Website: http://localhost:3000/
+- Admin: http://localhost:3000/admin (username: `admin`, initial password in `data/initial-password`)
+
+### Go live in production (Node + SQLite CMS)
+
+Set these environment variables on your Node 24+ server with persistent writable disk storage outside `public/`:
+
+```dotenv
+NODE_ENV=production
+SITE_URL=https://yourdomain.com
+PORT=3000
+DATA=/var/data/briz
+ADMIN_PASSWORD=<strong-12+-char-password>
+SMTP_URL=smtps://user:pass@smtp.example.com:465
+FROM=noreply@yourdomain.com
+MANAGEMENT_EMAIL=info@solutionbriz.com
+```
+
+Then run `npm ci && npm start` behind an HTTPS reverse proxy (Nginx / Caddy / Cloudflare). When `NODE_ENV=production`, HSTS, `upgrade-insecure-requests`, strict CSRF origin validation, and static caching activate automatically.
+
+---
+
+<sub>Powered by [Hirdyansh Pandey](https://github.com/hirdyanshpandey)</sub>
