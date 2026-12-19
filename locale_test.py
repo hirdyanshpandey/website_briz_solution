@@ -1,0 +1,31 @@
+from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+ for country,lang,locale in [('ES','es','en-US'),('FR','fr','en-US'),('IN','hi','hi-IN'),('DE','de','en-US'),('BR','pt','en-US'),('SA','ar','en-US'),('XX','de','de-DE'),('CA','fr','fr-CA'),('US','en','en-US')]:
+  a=b.new_page(locale=locale,viewport={'width':1440,'height':900},extra_http_headers={'x-test-region':country},reduced_motion='reduce')
+  a.on('pageerror',lambda e:print('ERROR',e))
+  a.set_default_timeout(3000)
+  a.goto('http://127.0.0.1:3210/')
+  a.wait_for_function('document.documentElement.lang==="'+lang+'"')
+  a.wait_for_timeout(180)
+  print(country,lang,a.locator('.caption h1').first.text_content(),a.evaluate('document.documentElement.scrollWidth'))
+  assert a.evaluate('document.documentElement.scrollWidth<=innerWidth')
+  a.screenshot(path='/tmp/'+country+'.jpg')
+  a.set_viewport_size({'width':390,'height':844})
+  a.wait_for_timeout(100)
+  a.screenshot(path='/tmp/m'+country+'.jpg')
+  if country in ['ES','SA','IN']:
+   a.click('#menu');a.click('.techNav');a.click('.n2');a.wait_for_timeout(150)
+   print(a.locator('#capTitle').text_content())
+   a.click('#askTopic')
+   a.wait_for_timeout(100)
+   a.screenshot(path='/tmp/a'+country+'.jpg')
+   a.click('#dismiss');a.click('#exit')
+   a.select_option('#siteLang','fr')
+   a.wait_for_function('document.documentElement.lang==="fr"')
+   a.goto('http://127.0.0.1:3210/products')
+   a.wait_for_function('document.documentElement.lang==="fr"')
+   assert a.locator('.card').count()==24
+   a.select_option('#siteLang','auto')
+   a.wait_for_function('document.documentElement.lang==="'+lang+'"')
+  a.close()

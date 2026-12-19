@@ -1,0 +1,386 @@
+{
+  "team": [
+    {
+      "name": "Amit Prajapati",
+      "description": "Founder & CEO"
+    },
+    {
+      "name": "Santosh Kumar Panda",
+      "description": "Head - Digital Transformation"
+    },
+    {
+      "name": "Nimain Giri",
+      "description": "Head - R & D"
+    },
+    {
+      "name": "Ashok Kumar Gupta",
+      "description": "VP - Sales & Marketing"
+    },
+    {
+      "name": "Sanjeev Bhatia",
+      "description": "VP - Campaign and Growth"
+    },
+    {
+      "name": "Deendayal Prajapati",
+      "description": "VP - Govt Relations"
+    }
+  ],
+  "cases": [
+    [
+      "SAP",
+      "Vodafone-EVO Roll out & Support Project",
+      "This project involves post implementation support for Vodafone Global in MM Module integrated with FI-CO, SD, HR, PS, XI, BW etc. Vodafone is the world\u2019s largest telecom company headquartered in UK.",
+      [
+        "\u2022 Handling the day-to-day user issues in PM & MM through Remedy (Issue Monitoring System) and providing satisfactory solutions.",
+        "\u2022 Handling issues related to MM IDOC\u2019s and Interfaces.",
+        "\u2022 Root cause analysis of issues.",
+        "\u2022 Designing of Functional specifications for various major and minor enhancements.",
+        "\u2022 Conducting simulation exercises of Unit testing and Integration testing during Simulation phase from offshore.",
+        "\u2022 Estimating cost impact of the change and documentation.",
+        "\u2022 Responsible for the complete new Roll out (R4 phase) of the Vodafone project which involves the expansion to countries like Spain and Ghana. This includes, Document review, Creating test scenarios, Integration testing, KT from client & then training the team for this new release.",
+        "\u2022 Configured & Implemented new changes in business process such as Automatic Account Determination, Stock Transport Order (STO), Release Strategy along with technical team as for R6 release as requested by client.",
+        "\u2022 Exposure to CATS Functionality as a part of R6 release & implemented requested changes & building of new reports for business process as per the requirements.",
+        "\u2022 Created & configured new plants & storage locations, Evaluated Receipt Settlement (ERS), Blanket PO, Auto PO creation process, Master Data & Pricing Procedure as per the user\u2019s requirements.",
+        "\u2022 Developed SAP APIs for data extraction as per the business guidelines.",
+        "\u2022 Exposure to Remedy Ticketing tool, HP Quality Centre for test cases creation in SAP as a part of daily work activity for this project.",
+        "\u2022 Exposure to Consignment Purchase Orders Functionality as a part of R10 release & implemented requested changes & building of new reports for business process as per the requirements."
+      ]
+    ],
+    [
+      "SAP",
+      "Abbott Labs SAP R3 Global Enhancement Project-Pharmaceuticals",
+      "This is an enhancement project in Order to Cash (OTC) and completely focused in Sales order process to Billing Process.",
+      [
+        "\u2022  SAP SD OTC cycle in Sale Order types and Deliver and Billing types.",
+        "\u2022 Pricing, Credit Management and AR Statements, Dunning Letters, Sepa Prenotification Forms.",
+        "\u2022 Critical Responsibility in Project Just for OTC Testing cycle.",
+        "\u2022  Closely monitoring the HPQC tool, to update the relevant status for the functional specification \u2013 Defect handling.",
+        "\u2022  Adhere to the existing landscape design and develop Functional Specification Documents for new requirements and CR (Change Request).",
+        "\u2022  Responsible for configuring SD components relevant to OTC team.",
+        "\u2022   Responsible to handle and perform various testing phase such as Remediation Testing Unit testing, Integration testing and Regression testing and support CAT testing.",
+        "\u2022   Strong SAP SD experience including focus areas of Sales order management, Deliveries, Billing Process.",
+        "\u2022   Good understanding of ABAP debugging and troubleshooting issues",
+        "\u2022   Worked on EDI and smart form.",
+        "\u2022  Resolving the issues related to different areas like Sales order, Delivery, Billing, Shipment documents troubleshooting and providing solution to the user."
+      ]
+    ],
+    [
+      "SAP",
+      "Zoetis Inc. \u2013 Support and Enhancement Project-Pharmaceuticals",
+      "",
+      [
+        "\u2022 Scheduling AMS calls to discuss Incidents and Change Request.",
+        "\u2022 Present Enhancement Request in Approval Board. for entire OTC track.",
+        "\u2022 Verify change request and TR change before presenting to approval board.",
+        "\u2022 Coordinate with business on critical issues.",
+        "\u2022 Ensure Transition completion for OTC.",
+        "\u2022 Assign work and get updates from team.",
+        "\u2022 Handled customer complaints, mission critical problems and escalations professionally.",
+        "\u2022 As Critical Resource I have taken main role in UPGRADE Testing from Sandbox to Preproduction Testing.",
+        "\u2022 Global Trade System, License Determination, Document type, configuration, Legal, Regulation, COO and SLL output, SPL list types, Vendor/Customer/Bank/Document Transfer.",
+        "\u2022 Pricing, Billing & Order Enhancements, Copy Control, Text Determination.",
+        "\u2022 BI Report Development product Price and cost review.",
+        "\u2022 Dunning Letter, Sepal Prenotification Form, GATP."
+      ]
+    ],
+    [
+      "Salesforce",
+      "Financial Event Marketing Leader",
+      "The Client wanted to update & modernize Salesforce usage to improve the sales and marketing cycles and leverage built-in Salesforce features to extract maximum ROI.",
+      [
+        "Experience with sales, marketing, and service cloud functional consulting.",
+        "Using Pardot, HubSpot, and Salesforce Marketing Cloud, we increased lead generation, increased deal closing, and measured marketing success.",
+        "A 360-degree view of clients is available on one platform thanks to the unidirectional and bidirectional connectivity of salesforce with different apps.",
+        "Using text analytics on survey data, we can determine customer sentiment.",
+        "By presenting data in charts and dashboards, users can better understand the business using various KPIs and ROI calculations.",
+        "Mobile users can access the Salesforce application on the go. reports and dashboards that use Wave analytics.",
+        "Improved Salesforce UX and UI transitions The user interface is vastly improved by Lightning."
+      ]
+    ],
+    [
+      "Salesforce",
+      "University, simplifies and streamlines the management of the student lifetime.",
+      "The Client wanted Students, teachers, and parents are being astounded by universities' automated procedures, quick access to information, and integrated experiences throughout the student journey.",
+      [
+        "Linking student data to a reliable platform.",
+        "For best effectiveness, automating student onboarding and acquisition.",
+        "Facilitating student success through simple information availability.",
+        "Making the lives of parents and teachers easier by providing a lone source of truth.",
+        "Using real-time intelligence to raise university performance.",
+        "Advancing digital transformation quickly."
+      ]
+    ],
+    [
+      "Salesforce",
+      "Builds frictionless, customized partner encounters.",
+      "The Client wanted a wealthy and strong client 360 and brilliantly robotization are making a difference Raymond Realty lock in and serve clients way better for a hassle-free home-buying involvement.",
+      [
+        "Utilizing innovation to lay the establishment for paramount partner experiences, ability to coordinated information and forms from numerous sources on one trusted stage, got to be the self- evident choice.",
+        "Computerization client sees customize intelligent quicken transformations.",
+        "Enabling accomplices victory utilizing innovation",
+        "Smooth benefit conveyance for higher buyer fulfilment.",
+        "Building a customer-centric approach on the back of innovation."
+      ]
+    ]
+  ],
+  "mission": [
+    "To build upon a reputation of being one of the most innovative and world class IT Solution and Service provider, we believe in doing our work in the most efficient way with robust and structured methodology, with gradual evolution from hard-work to smart-work culture, at onsite/offsite.",
+    "Boost the competitiveness and sustainability of organizations through innovative software solutions for excellence and enterprise compliance."
+  ],
+  "training": [
+    [
+      "Pilot & Flight Deck Operations",
+      "Cockpit familiarisation, system checks and in-flight coordination trained in a fully interactive flight deck."
+    ],
+    [
+      "Aircraft Walk-Around & Inspection",
+      "Pre-flight and post-flight visual inspections: structural integrity, oil levels, cargo compartments and APU systems."
+    ],
+    [
+      "Ground Crew Operations",
+      "Apron-side pushback, marshalling and baggage handling under low visibility, equipment faults and time pressure."
+    ],
+    [
+      "MRO Training",
+      "Procedural maintenance, repair and overhaul practice for ground engineers and technical staff on Meta Quest 3."
+    ]
+  ],
+  "nav": [
+    [
+      "About us",
+      "Company/AboutUs"
+    ],
+    [
+      "Mission and Vision",
+      "Company/MissionAndVision"
+    ],
+    [
+      "Corporate Philosophy",
+      "Company/CorporatePhilosophy"
+    ],
+    [
+      "Quality",
+      "Company/Quality"
+    ],
+    [
+      "Meet The Team",
+      "Company/MeetTheTeam"
+    ],
+    [
+      "Location",
+      "Company/Location"
+    ],
+    [
+      "Digital transformation",
+      "Services/DigitalTransformation"
+    ],
+    [
+      "Mobility",
+      "Services/Mobility"
+    ],
+    [
+      "SAP",
+      "Services/Sap"
+    ],
+    [
+      "Internet of things",
+      "Services/InternetOfThings"
+    ],
+    [
+      "DevOps",
+      "Services/DevOps"
+    ],
+    [
+      "Infrastructure & Cloud Services",
+      "Services/Cloud_Infrastructure"
+    ],
+    [
+      "Salesforce",
+      "Services/Salesforce"
+    ],
+    [
+      "AR/VR",
+      "Services/Augument_Reality_And_Virtual_Reality"
+    ],
+    [
+      "Embedded system",
+      "Services/EmbeddedSystem"
+    ],
+    [
+      "AI/Machine learning",
+      "Services/MachineLearningAndArtificialIntelligence"
+    ],
+    [
+      "Metaverse",
+      "Services/Metaverse"
+    ],
+    [
+      "AWS",
+      "Cloud/AWS"
+    ],
+    [
+      "Azure",
+      "Cloud/Azure"
+    ],
+    [
+      "GCP",
+      "Cloud/GCP"
+    ],
+    [
+      "Agriculture",
+      "Industry/Agriculture"
+    ],
+    [
+      "Aviation",
+      "Industry/Aviation"
+    ],
+    [
+      "Health care",
+      "Industry/Healthcare"
+    ],
+    [
+      "Energy and\u00a0utilities",
+      "Industry/EnergyAndUtilities"
+    ],
+    [
+      "Telecom",
+      "Industry/Telecom"
+    ],
+    [
+      "E-commerce",
+      "Industry/Ecommerce"
+    ],
+    [
+      "Travel & hospitality",
+      "Industry/TravelAndHospitality"
+    ],
+    [
+      "Technology",
+      "Industry/Technology"
+    ],
+    [
+      "Independent vendor",
+      "Industry/IndependentVendor"
+    ],
+    [
+      "Insurance",
+      "Industry/Insurance"
+    ],
+    [
+      "Logistics",
+      "Industry/Logistics"
+    ],
+    [
+      "Manufacturing",
+      "Industry/Manufacturing"
+    ],
+    [
+      "Banking",
+      "Industry/Banking"
+    ],
+    [
+      "Public\u00a0Services",
+      "Industry/PublicServices"
+    ],
+    [
+      "Retail",
+      "Industry/Retail"
+    ],
+    [
+      "B-ERP Suite",
+      "products/b-erp-suite"
+    ],
+    [
+      "B-Banking",
+      "products/b-banking"
+    ],
+    [
+      "B-Health",
+      "products/b-health"
+    ],
+    [
+      "B-POS ERP",
+      "products/b-pos-erp"
+    ],
+    [
+      "B-People",
+      "products/b-people"
+    ],
+    [
+      "B-DMS",
+      "products/b-dms"
+    ],
+    [
+      "B-Force",
+      "products/b-force"
+    ],
+    [
+      "B-WMS",
+      "products/b-wms"
+    ],
+    [
+      "B-Live",
+      "products/b-live"
+    ],
+    [
+      "B-Order",
+      "products/b-order"
+    ],
+    [
+      "B-CRM",
+      "products/b-crm"
+    ],
+    [
+      "B-Accounting",
+      "products/b-accounting"
+    ],
+    [
+      "B-ProManage",
+      "products/b-promanage"
+    ],
+    [
+      "B-Dochub",
+      "products/b-dochub"
+    ],
+    [
+      "B-OptiAsset",
+      "products/b-optiasset"
+    ],
+    [
+      "B-Governance",
+      "products/b-governance"
+    ],
+    [
+      "B-Education",
+      "products/b-education"
+    ],
+    [
+      "B-Annadata",
+      "products/b-annadata"
+    ],
+    [
+      "B-Haritkranti",
+      "products/b-haritkranti"
+    ],
+    [
+      "B-DKD (Dharti Ka Doctor)",
+      "products/b-dkd"
+    ],
+    [
+      "B-EHSmart",
+      "products/b-ehsmart"
+    ],
+    [
+      "B-GIS",
+      "products/b-gis"
+    ],
+    [
+      "B-GenX ERP",
+      "products/b-genx-erp"
+    ],
+    [
+      "B-Smart",
+      "products/b-smart"
+    ]
+  ]
+}
