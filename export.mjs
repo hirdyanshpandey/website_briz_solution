@@ -4,7 +4,7 @@ fs.cpSync('public',out,{recursive:true})
 fs.mkdirSync(out+'/engine',{recursive:true})
 for(const file of ['three.core.js','three.module.js'])fs.copyFileSync('node_modules/three/build/'+file,out+'/engine/'+file)
 fs.copyFileSync('node_modules/three/LICENSE',out+'/engine/LICENSE.txt')
-const get=async p=>{let res=await fetch('http://127.0.0.1:3197'+p);if(!res.ok)throw Error(p);return (await res.text()).replace(/https?:\/\/[^/]+(?=\/)/g,x=>x.includes('localhost')||x.includes('preview.chatgpt.site')?base:x)}
+const get=async p=>{let res=await fetch('http://127.0.0.1:3197'+p);if(!res.ok)throw Error(p);return (await res.text()).replace(/https?:\/\/(?:localhost(?::\d+)?|[^/"']*preview\.chatgpt\.site)/g,x=>x.includes('localhost')||x.includes('preview.chatgpt.site')?base:x)}
 fs.writeFileSync(out+'/briz-data.json',await get('/briz-data.json'))
 let map=await get('/sitemap.xml')
 let paths=[...map.matchAll(/<loc>([^<]+)/g)].map(m=>new URL(m[1]).pathname)

@@ -12,4 +12,10 @@ try{
  }
  rmSync('sites/briz/source',{recursive:true,force:true})
  await import('./export.mjs')
-}finally{server.kill();rmSync(DATA,{recursive:true,force:true})}
+}finally{
+ if(server.exitCode===null){
+  server.kill()
+  await new Promise(resolve=>server.once('exit',resolve))
+ }
+ rmSync(DATA,{recursive:true,force:true})
+}
